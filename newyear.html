@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy New Year 🎉</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎆 Happy New Year 🎆</h1>
+    <p>New beginnings • New dreams • New joy</p>
+  </div>
+
+  <!-- Confetti -->
+  <div class="confetti">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+</body>
+</html>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* Center content */
+.container {
+  text-align: center;
+  z-index: 10;
+  padding: 20px;
+}
+
+.container h1 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  animation: glow 2s infinite alternate;
+}
+
+.container p {
+  font-size: clamp(1rem, 3vw, 1.4rem);
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* Glow effect */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px gold;
+  }
+  to {
+    text-shadow: 0 0 30px gold, 0 0 60px orange;
+  }
+}
+
+/* Confetti */
+.confetti span {
+  position: absolute;
+  top: -10px;
+  width: 8px;
+  height: 16px;
+  background: red;
+  animation: fall linear infinite;
+  opacity: 0.9;
+}
+
+/* Randomized look */
+.confetti span:nth-child(1)  { left: 5%;  background: #ff0; animation-duration: 4s; }
+.confetti span:nth-child(2)  { left: 10%; background: #f0f; animation-duration: 3s; }
+.confetti span:nth-child(3)  { left: 15%; background: #0ff; animation-duration: 5s; }
+.confetti span:nth-child(4)  { left: 20%; background: #0f0; animation-duration: 3.5s; }
+.confetti span:nth-child(5)  { left: 25%; background: #f00; animation-duration: 4.2s; }
+.confetti span:nth-child(6)  { left: 30%; background: #ff6600; animation-duration: 3.8s; }
+.confetti span:nth-child(7)  { left: 35%; background: #66ff66; animation-duration: 4.6s; }
+.confetti span:nth-child(8)  { left: 40%; background: #3399ff; animation-duration: 3.2s; }
+.confetti span:nth-child(9)  { left: 45%; background: #cc33ff; animation-duration: 5s; }
+.confetti span:nth-child(10) { left: 50%; background: #ffff66; animation-duration: 3.9s; }
+.confetti span:nth-child(11) { left: 55%; background: #ff99cc; animation-duration: 4.4s; }
+.confetti span:nth-child(12) { left: 60%; background: #99ccff; animation-duration: 3.6s; }
+.confetti span:nth-child(13) { left: 65%; background: #33ffcc; animation-duration: 4.9s; }
+.confetti span:nth-child(14) { left: 70%; background: #ff3333; animation-duration: 3.1s; }
+.confetti span:nth-child(15) { left: 75%; background: #ccff33; animation-duration: 4.7s; }
+.confetti span:nth-child(16) { left: 80%; background: #9933ff; animation-duration: 3.4s; }
+.confetti span:nth-child(17) { left: 85%; background: #33ccff; animation-duration: 5.1s; }
+.confetti span:nth-child(18) { left: 90%; background: #ffcc00; animation-duration: 3.3s; }
+.confetti span:nth-child(19) { left: 95%; background: #00ffcc; animation-duration: 4.8s; }
+.confetti span:nth-child(20) { left: 100%;background: #ff6699; animation-duration: 3.7s; }
+
+@keyframes fall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+/* Mobile spacing */
+@media (max-width: 600px) {
+  .container {
+    padding: 10px;
+  }
+}
+
+</style>
